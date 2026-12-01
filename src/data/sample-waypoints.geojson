@@ -1,0 +1,35 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [115.83, -31.9614] },
+      "properties": { "title": "Kings Park", "description": "Views over the city and river." }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [115.858, -31.958] },
+      "properties": { "title": "Elizabeth Quay", "description": "Waterfront in the CBD." }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [115.751, -31.994] },
+      "properties": { "title": "Cottesloe Beach", "description": "Classic Perth beach." }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [115.764, -32.0556] },
+      "properties": { "title": "Fremantle Prison", "description": "Historic convict-era prison." }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [115.539, -32.0036] },
+      "properties": { "title": "Rottnest Island", "description": "Quokkas and bike trails." }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [115.157, -30.6006] },
+      "properties": { "title": "The Pinnacles", "description": "Limestone formations in Nambung National Park." }
+    }
+  ]
+}
